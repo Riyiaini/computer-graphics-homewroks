@@ -1,0 +1,222 @@
+[
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glew",
+  "command": "/usr/bin/cc -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -w -o CMakeFiles/glew.dir/src/glew.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/src/glew.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/src/glew.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glew",
+  "command": "/usr/bin/cc -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -w -o CMakeFiles/glew.dir/src/glewinfo.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/src/glewinfo.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/src/glewinfo.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glew",
+  "command": "/usr/bin/cc -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -w -o CMakeFiles/glew.dir/src/visualinfo.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/src/visualinfo.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/src/visualinfo.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/context.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/context.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/context.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/init.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/init.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/init.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/input.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/input.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/input.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/monitor.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/monitor.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/monitor.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/window.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/window.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/window.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/x11_init.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/x11_init.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/x11_init.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/x11_monitor.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/x11_monitor.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/x11_monitor.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/x11_window.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/x11_window.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/x11_window.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/xkb_unicode.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/xkb_unicode.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/xkb_unicode.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/linux_joystick.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/linux_joystick.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/linux_joystick.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/posix_time.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/posix_time.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/posix_time.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/posix_tls.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/posix_tls.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/posix_tls.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src",
+  "command": "/usr/bin/cc -DGLEW_STATIC -D_GLFW_USE_CONFIG_H -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/deps/glfw/src\" -fPIC   -Wall -w -o CMakeFiles/glfw.dir/glx_context.c.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/glx_context.c\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glfw/src/glx_context.c"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/vector2D.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/vector2D.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/vector2D.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/vector3D.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/vector3D.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/vector3D.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/vector4D.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/vector4D.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/vector4D.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/matrix3x3.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/matrix3x3.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/matrix3x3.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/matrix4x4.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/matrix4x4.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/matrix4x4.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/quaternion.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/quaternion.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/quaternion.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/complex.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/complex.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/complex.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/color.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/color.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/color.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/osdtext.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/osdtext.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/osdtext.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/osdfont.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/osdfont.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/osdfont.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/viewer.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/viewer.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/viewer.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/base64.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/base64.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/base64.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/CGL/src",
+  "command": "/usr/bin/c++ -DGLEW_STATIC -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/deps/glew/include\" -I/usr/include/freetype2 -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src\"  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -std=gnu++0x -m64 -lXi -lXxf86vm -lXinerama -lXcursor -lXfixes -lXrandr -lXext -lXrender -lX11 -lpthread -lxcb -lXau -O3 -fopenmp -o CMakeFiles/CGL.dir/tinyxml2.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/tinyxml2.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/src/tinyxml2.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/bezierPatch.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/bezierPatch.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/bezierPatch.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/bezierCurve.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/bezierCurve.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/bezierCurve.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/scene.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/scene.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/scene.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/camera.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/camera.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/camera.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/light.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/light.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/light.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/mesh.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/mesh.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/mesh.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/material.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/material.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/material.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/texture.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/texture.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/texture.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/collada.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/collada.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/collada.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/halfEdgeMesh.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/halfEdgeMesh.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/halfEdgeMesh.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/student_code.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/student_code.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/student_code.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/meshEdit.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/meshEdit.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/meshEdit.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/main.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/main.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/main.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/png.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/png.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/png.cpp"
+},
+{
+  "directory": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/build/src",
+  "command": "/usr/bin/c++  -I\"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/CGL/include\" -I/usr/include/freetype2  -std=gnu++11 -m64 -Wconversion -O3 -fopenmp -o CMakeFiles/meshedit.dir/timer.cpp.o -c \"/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/timer.cpp\"",
+  "file": "/home/forever19/workspace/计算机图形学/作业2 几何建模与处理/code/src/timer.cpp"
+}
+]
